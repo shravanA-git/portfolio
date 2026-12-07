@@ -6,25 +6,26 @@ export const SITE_URL = "https://shravananand.me";
 export const SITE_TITLE = "Shravan Anand · CS + Economics @ Duke '30";
 
 export const SITE_DESCRIPTION =
-  "Shravan Anand's portfolio: quantitative finance, equity research, and applied machine learning. Timestamped stock pitches, macro regime detection, and earnings-call sentiment. CS + Economics, Duke University Class of 2030.";
+  "Shravan Anand's portfolio: software, venture investing, and applied machine learning. Assistive hardware, AI coding agents, macro regime detection, and equity research. CS + Economics, Duke University Class of 2030.";
 
 export const RESUME_PATH = "/Shravan_Anand_Resume.pdf";
 
 export const PERSON = {
   name: "Shravan Anand",
   subtitle: "CS + Economics · Duke University · Class of 2030",
-  kicker: "Quantitative finance, equity research, and applied machine learning",
+  kicker: "Software, venture investing, and applied machine learning",
   email: "shravan.anand.2026@gmail.com",
   github: "https://github.com/shravanA-git",
   linkedin: "https://www.linkedin.com/in/shravan-anand",
   about: [
     "First-year at Duke University, Class of 2030, studying Computer Science and Economics.",
+    "Right now I am an investment analyst at Duke Venture Group and Duke Impact Investing Group, and our team placed 1st of 28 at Duke's Venture Capital Investment Competition.",
     "I got interested in markets before I got interested in code. Trading a DECA portfolio to the top 4% of 5,000 teams taught me that most of an investment thesis is unfalsifiable hand-waving, and that the interesting question is not what do you think but what would prove you wrong. Everything I have built since is an attempt to answer that question with data.",
     "That means equity research where every pitch is timestamped in git and scored against the S&P 500 with no retroactive edits; a Hidden Markov Model that classifies the macro cycle into four regimes off 35 years of FRED data; and an earnings-call model that asks whether a company sounded better or worse than its economic climate would predict. The engineering exists to make the research falsifiable, not the other way around.",
     "Each project starts as a research question and ends as a working pipeline, with the data to back it up.",
   ],
   seeking:
-    "I am recruiting for investment and consulting clubs at Duke this fall, and looking for summer 2027 internships in equity research, investment banking, or consulting.",
+    "I am looking for summer 2027 internships in venture capital, investing, and software engineering.",
 } as const;
 
 export type NavLink = { label: string; href: string };
@@ -73,6 +74,25 @@ export const PROJECTS: Project[] = [
       { label: "Live Site \u2192", href: "https://cofound-tau.vercel.app" },
     ],
     image: "/images/cofound.png",
+  },
+  {
+    slug: "pulsepath",
+    title: "PulsePath",
+    category: "Assistive Wearable",
+    period: "2026",
+    description:
+      "A headband that turns direction into touch, built by a team of three at HackPrinceton. It uses vibration to point deaf users toward someone calling their name and low-vision users toward objects. I wrote the Python integration layer, the live dashboard, and the sound-direction estimation. Results come from limited prototype evaluations.",
+    stats: [
+      { value: "15/16", label: "Directions correct, worn-band tests with a recorded clip" },
+      { value: "93.3%", label: "Object-side accuracy on four eval clips" },
+      { value: "4 motors", label: "Eight directions of haptic feedback" },
+      { value: "$30\u201350", label: "Estimated parts cost, excluding the laptop" },
+    ],
+    tags: ["Python", "ESP32", "YOLO", "faster-whisper", "WebSockets"],
+    links: [
+      { label: "Devpost \u2192", href: "https://devpost.com/software/thinkingcap-7ut3nj" },
+      { label: "Code on GitHub \u2192", href: "https://github.com/shravanA-git/haptic-direction-band" },
+    ],
   },
   {
     slug: "argus",
@@ -218,6 +238,7 @@ export const PROJECTS: Project[] = [
 export type Award = { title: string; detail: string };
 
 export const AWARDS: Award[] = [
+  { title: "1st Place \u00b7 Duke Venture Capital Investment Competition", detail: "1st of 28 teams; advanced to regionals" },
   { title: "Top 4% \u00b7 DECA Stock Market Game", detail: "80% portfolio growth, top 4% of 5,000+ teams internationally" },
   { title: "2nd Place \u00b7 Texas State DECA", detail: "Principles of Finance" },
   { title: "1st Place \u00b7 Qorvo Young Innovators Award", detail: "Dallas Regional Science Fair, selected from 11,000+ students" },
@@ -258,6 +279,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export type LeadershipItem = { role: string; detail: string };
 
 export const LEADERSHIP: LeadershipItem[] = [
+  { role: "Investment Analyst, Duke Venture Group", detail: "Source pre-seed and early-seed startups for Duke's student venture fund" },
+  { role: "Investment Analyst, Duke Impact Investing Group", detail: "Sourced 40+ seed and Series A startups through cold outreach and founder calls" },
   { role: "Founder & President, Data Science Club", detail: "Built a 50+ member organization with a full curriculum and monthly workshops" },
   { role: "Director of Membership, DECA", detail: "Grew chapter membership from 300 to 400 students (+33%)" },
   { role: "Student Researcher & Senior Mentor, NASA HAS", detail: "8-month aerospace research program; mentored on the Moonshot CAD project" },
@@ -311,7 +334,7 @@ export const EXPLORE_CARDS: ExploreCard[] = [
     index: "03",
     label: "Awards",
     description:
-      "State and international recognition in DECA finance competition and independent research.",
+      "A venture capital competition win, plus DECA finance and independent research honors.",
     meta: `${AWARDS.length} awards`,
   },
   {
@@ -327,7 +350,7 @@ export const EXPLORE_CARDS: ExploreCard[] = [
     index: "05",
     label: "Leadership",
     description:
-      "Founding and leading student organizations, mentoring peers, and growing community programs.",
+      "Investing at Duke, plus founding student organizations, mentoring peers, and growing community programs.",
     meta: `${LEADERSHIP.length} roles`,
   },
   {
@@ -335,7 +358,7 @@ export const EXPLORE_CARDS: ExploreCard[] = [
     index: "06",
     label: "Contact",
     description:
-      "Recruiting for investment and consulting clubs at Duke, and open to conversations about equity research and summer 2027 internships.",
+      "Open to conversations about venture investing, software, and summer 2027 internships.",
     meta: `${CONTACT_LINKS.length} channels`,
   },
 ];
