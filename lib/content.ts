@@ -241,7 +241,7 @@ export const AWARDS: Award[] = [
   { title: "1st Place \u00b7 Duke Venture Capital Investment Competition", detail: "1st of 28 teams; advanced to regionals" },
   { title: "Top 4% \u00b7 DECA Stock Market Game", detail: "80% portfolio growth, top 4% of 5,000+ teams internationally" },
   { title: "2nd Place \u00b7 Texas State DECA", detail: "Principles of Finance" },
-  { title: "1st Place \u00b7 Qorvo Young Innovators Award", detail: "Dallas Regional Science Fair, selected from 11,000+ students" },
+  { title: "1st Place \u00b7 Qorvo Young Innovators Award", detail: "Dallas Regional Science Fair, selected from 1,000+ entries" },
   { title: "DECA ICDC Thrive Academy Nominee", detail: "1 of 500 students nominated internationally" },
   { title: "National Merit Commended Scholar", detail: "" },
 ];
@@ -281,7 +281,7 @@ export type LeadershipItem = { role: string; detail: string };
 export const LEADERSHIP: LeadershipItem[] = [
   { role: "Investment Analyst, Duke Venture Group", detail: "Source pre-seed and early-seed startups for Duke's student venture fund" },
   { role: "Investment Analyst, Duke Impact Investing Group", detail: "Sourced 40+ seed and Series A startups through cold outreach and founder calls" },
-  { role: "Founder & President, Data Science Club", detail: "Built a 50+ member organization with a full curriculum and monthly workshops" },
+  { role: "Founder & President, Data Science Club", detail: "Built a 200-member organization with a full curriculum and monthly workshops" },
   { role: "Director of Membership, DECA", detail: "Grew chapter membership from 300 to 400 students (+33%)" },
   { role: "Student Researcher & Senior Mentor, NASA HAS", detail: "8-month aerospace research program; mentored on the Moonshot CAD project" },
   { role: "Legislative & Youth Mentor, NAAF", detail: "Built a national peer-support community and piloted a Discord support network" },
