@@ -279,7 +279,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export type LeadershipItem = { role: string; detail: string };
 
 export const LEADERSHIP: LeadershipItem[] = [
-  { role: "Incoming Portfolio Analyst, Harbright Ventures", detail: "Starting spring 2027" },
+  { role: "Incoming Portfolio Analyst, Harbright Ventures", detail: "Starting spring 2027 through Duke Venture Group: tracking portfolio companies and helping inform follow-on investment decisions" },
   { role: "Investment Analyst, Duke Venture Group", detail: "Source pre-seed and early-seed startups for Duke's student venture fund" },
   { role: "Investment Analyst, Duke Impact Investing Group", detail: "Sourced 40+ seed and Series A startups through cold outreach and founder calls" },
   { role: "Founder & President, Data Science Club", detail: "Built a 200-member organization with a full curriculum and monthly workshops" },
