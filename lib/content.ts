@@ -19,7 +19,7 @@ export const PERSON = {
   linkedin: "https://www.linkedin.com/in/shravan-anand",
   about: [
     "First-year at Duke University, Class of 2030, studying Computer Science and Economics.",
-    "Right now I am an investment analyst at Duke Venture Group and Duke Impact Investing Group, and our team placed 1st of 28 at Duke's Venture Capital Investment Competition.",
+    "Right now I am an investment analyst at Duke Venture Group and Duke Impact Investing Group, and our team placed 1st of 28 at Duke's Venture Capital Investment Competition. In spring 2027 I join Harbright Ventures as an incoming Portfolio Analyst.",
     "I got interested in markets before I got interested in code. Trading a DECA portfolio to the top 4% of 5,000 teams taught me that most of an investment thesis is unfalsifiable hand-waving, and that the interesting question is not what do you think but what would prove you wrong. Everything I have built since is an attempt to answer that question with data.",
     "That means equity research where every pitch is timestamped in git and scored against the S&P 500 with no retroactive edits; a Hidden Markov Model that classifies the macro cycle into four regimes off 35 years of FRED data; and an earnings-call model that asks whether a company sounded better or worse than its economic climate would predict. The engineering exists to make the research falsifiable, not the other way around.",
     "Each project starts as a research question and ends as a working pipeline, with the data to back it up.",
@@ -120,9 +120,9 @@ export const PROJECTS: Project[] = [
     category: "Macro Regime Detection",
     period: "2026",
     description:
-      "A live quantitative research platform that classifies the US economy into four macro regimes (Expansion, Late-Cycle, Recovery, Contraction) using a Hidden Markov Model trained on 35 years of FRED data. A walk-forward validated AutoGluon ensemble forecasts next-month regime transitions. Full stack: Python HMM + FastAPI backend, Next.js 16 frontend, deployed on Vercel.",
+      "A live quantitative research platform that classifies the US economy into four macro regimes (Expansion, Late-Cycle, Recovery, Contraction) using a Hidden Markov Model trained on 35 years of FRED data. An AutoGluon ensemble forecasts next month's regime. Full stack: Python HMM + FastAPI backend, Next.js 16 frontend, deployed on Vercel.",
     stats: [
-      { value: "90.4%", label: "Walk-forward validation accuracy" },
+      { value: "4 regimes", label: "Expansion, Late-Cycle, Recovery, Contraction" },
       { value: "35 yrs", label: "FRED macroeconomic data, 1990\u20132026" },
       { value: "5-state", label: "GaussianHMM with Viterbi decoding" },
       { value: "Live", label: "Deployed to production on Vercel" },
@@ -218,7 +218,7 @@ export const PROJECTS: Project[] = [
     slug: "rocket-flow",
     title: "Rocket Flow",
     category: "Simulation + ML Pipeline",
-    period: "2024\u20132025",
+    period: "2024\u20132026",
     description:
       "A computational pipeline that generates rocket fin geometries in OpenSCAD, runs them through 1,000+ OpenFOAM simulations, and trains an AutoGluon ensemble to predict drag from geometric parameters. SHAP analysis reveals which fin dimensions matter most. The ensemble reached R\u00b2 = 0.989, outperforming polynomial regression and standalone random forests.",
     stats: [
@@ -253,7 +253,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     label: "Quantitative Finance",
     skills: ["Valuation", "DCF Modeling", "Comparable Company Analysis",
              "Equity Research", "Time-Series Modeling", "Macro Economics",
-             "Hidden Markov Models", "Walk-Forward Validation", "FRED API", "SEC EDGAR"],
+             "Hidden Markov Models", "FRED API", "SEC EDGAR"],
   },
   {
     label: "Machine Learning & Data",
@@ -279,12 +279,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export type LeadershipItem = { role: string; detail: string };
 
 export const LEADERSHIP: LeadershipItem[] = [
+  { role: "Incoming Portfolio Analyst, Harbright Ventures", detail: "Starting spring 2027" },
   { role: "Investment Analyst, Duke Venture Group", detail: "Source pre-seed and early-seed startups for Duke's student venture fund" },
   { role: "Investment Analyst, Duke Impact Investing Group", detail: "Sourced 40+ seed and Series A startups through cold outreach and founder calls" },
   { role: "Founder & President, Data Science Club", detail: "Built a 200-member organization with a full curriculum and monthly workshops" },
   { role: "Director of Membership, DECA", detail: "Grew chapter membership from 300 to 400 students (+33%)" },
   { role: "Student Researcher & Senior Mentor, NASA HAS", detail: "8-month aerospace research program; mentored on the Moonshot CAD project" },
-  { role: "Legislative & Youth Mentor, NAAF", detail: "Built a national peer-support community and piloted a Discord support network" },
+  { role: "Legislative & Youth Mentor, NAAF", detail: "Mentored teens with alopecia and helped design a peer-support community" },
   { role: "Court Lead, ACEing Autism", detail: "100+ volunteer hours; trained 15+ volunteers per session" },
   { role: "Competition Officer, Mu Alpha Theta", detail: "Led the school's 1st-place math team and ran AMC prep sessions" },
   { role: "Student Ambassador & PALS Mentor", detail: "District presentations on study skills and peer mentorship" },
